@@ -7,7 +7,6 @@ Static HTML
 
 ## Files
 - `index.html`
-- `README.md`
 
 
 ## Run
